@@ -1,9 +1,9 @@
 
 # Hi 👋 I'm Lantav Verma
 
-🎓 B.Tech CSE Student
+Java Backend Developer
 
-☕ Aspiring Java Backend Developer
+Building scalable backend applications with Java and Spring Boot.
 
 ---
 
@@ -21,6 +21,22 @@
 - Become a Java Backend Engineer
 - Build real-world backend projects
 - Contribute to Open Source
+
+---
+
+## Intrested in 
+
+Backend Development
+
+Java
+
+Spring Boot
+
+REST APIs
+
+Microservices
+
+SQL
 
 ---
 
