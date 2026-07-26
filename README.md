@@ -1,5 +1,5 @@
 
-<!-# Hi 👋 I'm Lantav Verma
+# Hi 👋 I'm Lantav Verma
 
 🎓 B.Tech CSE Student
 
@@ -45,6 +45,4 @@ VS Code
 LinkedIn -- www.linkedin.com/in/lantav-verma-773a0526a
 
 Email -- lantavdheerajverma.006@gmail.com
-Lantav-Verma/Lantav-Verma is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
