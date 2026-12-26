@@ -25,4 +25,5 @@ Building RESTful backend applications with **Java, Spring Boot, Hibernate, and M
 
 ### 📫 Connect With Me
 - **LinkedIn:** [linkedin.com/in/lantav-verma-773a0526a](https://www.linkedin.com/in/lantav-verma-773a0526a)
+- **Email:** lantavdheerajverma.006@gmail.com
 
