@@ -1,64 +1,28 @@
 
-# Hi 👋 I'm Lantav Verma
+# Hi 👋, I'm Lantav Verma
 
-Java Backend Developer
-
-Building scalable backend applications with Java and Spring Boot.
-
----
-
-## Currently Learning
-
-- Java
-- Data Structures & Algorithms
-- SQL
-- Spring Boot
+**CSE Student | Java Backend Developer**  
+Building RESTful backend applications with **Java, Spring Boot, Hibernate, and MySQL** — focused on understanding *how* systems work under the hood.
 
 ---
 
-## Goals
+### 🚀 Currently Working On
+- Building REST APIs with **Spring Boot** (layered `Controller → Service → Repository` architecture)
+- Moving from in-memory CRUD to **Spring Data JPA + MySQL**
+- Next up: **Authentication** (`/register`, `/login`) with **Spring Security & JWT**
+- Practicing **Data Structures & Algorithms** in Java
 
-- Become a Java Backend Engineer
-- Build real-world backend projects
-- Contribute to Open Source
+### 🛠️ Tech Stack
+- **Languages:** Java, SQL, C++, C
+- **Backend:** Spring Boot, Spring Framework, REST APIs, Hibernate, JDBC
+- **Database:** MySQL
+- **Tools:** IntelliJ IDEA, Postman, Git, GitHub, Maven, Eclipse
 
----
+### 🎯 Goals
+- Land a **Java / Backend Development Internship**
+- Build and ship real-world, end-to-end backend projects
+- Start contributing to open source
 
-## Intrested in 
-
-Backend Development
-
-Java
-
-Spring Boot
-
-REST APIs
-
-Microservices
-
-SQL
-
----
-
-## Tech Stack
-
-Java
-
-MySQL
-
-Git
-
-GitHub
-
-Ecllipse IDEA
-
-VS Code
-
----
-
-## Contact
-
-LinkedIn -- www.linkedin.com/in/lantav-verma-773a0526a
-
-Email -- lantavdheerajverma.006@gmail.com
+### 📫 Connect With Me
+- **LinkedIn:** [linkedin.com/in/lantav-verma-773a0526a](https://www.linkedin.com/in/lantav-verma-773a0526a)
 
