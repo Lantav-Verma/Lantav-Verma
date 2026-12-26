@@ -8,8 +8,7 @@ Building RESTful backend applications with **Java, Spring Boot, Hibernate, and M
 
 ### 🚀 Currently Working On
 - Building REST APIs with **Spring Boot** (layered `Controller → Service → Repository` architecture)
-- Moving from in-memory CRUD to **Spring Data JPA + MySQL**
-- Next up: **Authentication** (`/register`, `/login`) with **Spring Security & JWT**
+- Currently Working with **Spring Data JPA and Spring Security**
 - Practicing **Data Structures & Algorithms** in Java
 
 ### 🛠️ Tech Stack
